@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clientes CRUD</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <h1>Gestión de clientes</h1>
+
+  <section>
+    <h2>Consultar clientes</h2>
+    <form id="form-consultar">
+      <input type="text" id="rutConsulta" placeholder="RUT">
+      <input type="number" id="edadConsulta" placeholder="Edad">
+      <input type="number" id="edadMinConsulta" placeholder="Edad mínima">
+      <input type="number" id="edadMaxConsulta" placeholder="Edad máxima">
+      <input type="text" id="nombreConsulta" placeholder="Nombre o prefijo">
+      <button type="submit">Consultar</button>
+    </form>
+  </section>
+
+  <section>
+    <h2>Crear cliente</h2>
+    <form id="form-crear">
+      <input type="text" id="rutCrear" placeholder="RUT" required>
+      <input type="text" id="nombreCrear" placeholder="Nombre" required>
+      <input type="number" id="edadCrear" placeholder="Edad" required>
+      <button type="submit">Crear</button>
+    </form>
+  </section>
+
+  <section>
+    <h2>Modificar cliente</h2>
+    <form id="form-modificar">
+      <input type="text" id="rutModificar" placeholder="RUT" required>
+      <input type="text" id="nombreModificar" placeholder="Nuevo nombre" required>
+      <button type="submit">Modificar</button>
+    </form>
+  </section>
+
+  <section>
+    <h2>Eliminar cliente</h2>
+    <form id="form-eliminar-rut">
+      <input type="text" id="rutEliminar" placeholder="RUT a eliminar">
+      <button type="submit">Eliminar por RUT</button>
+    </form>
+
+    <form id="form-eliminar-edad">
+      <input type="number" id="edadEliminar" placeholder="Edad a eliminar">
+      <button type="submit">Eliminar por edad</button>
+    </form>
+
+    <form id="form-eliminar-rango">
+      <input type="number" id="edadMinEliminar" placeholder="Edad mínima">
+      <input type="number" id="edadMaxEliminar" placeholder="Edad máxima">
+      <button type="submit">Eliminar por rango</button>
+    </form>
+  </section>
+
+  <section>
+    <h2>Resultado</h2>
+    <pre id="resultado"></pre>
+  </section>
+
+  <script src="/script.js"></script>
+</body>
+</html>
